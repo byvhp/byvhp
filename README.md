@@ -6,8 +6,10 @@
   </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./bio-light-v10.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./bio-dark-v6.svg">
-  <img src="./bio-dark-v6.svg" width="1080" alt="Vahap Efe Pala — Malatya İnönü Üniversitesi’nde Bilgisayar Mühendisliği okuyorum. Programlama dilleri: C, C++, Java, Python, JavaScript, TypeScript. Web ve mobil: CSS, React Native. GitHub: byvhp.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./bio-light-640.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./bio-dark-640.svg">
+    <img src="./bio-dark-640.svg" width="640" alt="Vahap Efe Pala — Malatya İnönü Üniversitesi’nde Bilgisayar Mühendisliği okuyorum. Programlama dilleri: C, C++, Java, Python, JavaScript, TypeScript. Web ve mobil: CSS, React Native. GitHub: byvhp.">
+  </picture>
+</p>
