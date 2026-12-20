@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./wings-light-v14.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./wings-light-v15.webp">
     <source media="(prefers-color-scheme: dark)" srcset="./wings-dark-v12.webp">
     <img src="./wings-dark-v12.webp" width="800" alt="The Betrayal — Ay ışığında kırmızı kanatlı iki figür. ASCII animasyonu @dwcminh.ascii.">
   </picture>
