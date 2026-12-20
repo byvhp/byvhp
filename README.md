@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./wings-light-v10.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./wings-dark-v10.svg">
-  <img src="./wings-dark-v10.svg" width="1080" alt="Ay ışığında iki kanatlı figür; detaylı tüy katmanları, belirgin kanat çırpışı ve hareketli parçacıklarla vektör ASCII animasyonu. Referans: @dwcminh.ascii.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./wings-light-v12.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./wings-dark-v12.webp">
+    <img src="./wings-dark-v12.webp" width="522" alt="The Betrayal — Ay ışığında kırmızı kanatlı iki figür. ASCII animasyonu @dwcminh.ascii.">
+  </picture>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./bio-light-v10.svg">
