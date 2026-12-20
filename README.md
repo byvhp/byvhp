@@ -1,9 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./wings-light-v7.png">
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./wings-dark-v7.png">
-  <source media="(prefers-color-scheme: light)" srcset="./wings-light-v7.gif">
-  <source media="(prefers-color-scheme: dark)" srcset="./wings-dark-v7.gif">
-  <img src="./wings-dark-v7.gif" width="1080" alt="Ay ışığında iki kanatlı figür. Kırmızı kanatlar ve hareketli parçacıklarla ASCII animasyonu. Referans: @dwcminh.ascii.">
+  <source media="(prefers-color-scheme: light)" srcset="./wings-light-v8.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./wings-dark-v8.svg">
+  <img src="./wings-dark-v8.svg" width="1080" alt="Ay ışığında kırmızı kanatlı iki figür; ölçeklenebilir karakterlerle yeniden çizilmiş vektör ASCII animasyonu. Referans: @dwcminh.ascii.">
 </picture>
 
 <picture>
